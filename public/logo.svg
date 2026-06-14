@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" height="48">
+  <!-- parallelogram mark -->
+  <polygon points="4,4 36,4 30,44 0,44" fill="white" opacity="0.9"/>
+  <!-- colruyt wordmark -->
+  <text x="42" y="34" font-family="'Dynamite','Nunito','Arial Black',sans-serif" font-size="28" font-weight="900" fill="white" letter-spacing="-0.5">colruyt</text>
+</svg>

@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment — bevat geheime API-sleutels, nooit committen
+.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# Uploads (tijdelijke bestanden)
+uploads/
+
+# Build output (indien later toegevoegd)
+dist/
+build/
